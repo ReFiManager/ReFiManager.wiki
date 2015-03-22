@@ -34,3 +34,4 @@ or not
 ```js
 ReFiManager.create(document.getElementById("example"), {options})
 ```
+For more informations about `options` and configuration please see [[Configuration]]
