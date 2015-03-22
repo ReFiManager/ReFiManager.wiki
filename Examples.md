@@ -28,7 +28,7 @@ index.html
         }
       }
     </script>
-</body>
+  </body>
 </html>
 ```
 pop-up.html
@@ -37,15 +37,14 @@ pop-up.html
 <html>
   <head>
     <meta charset="utf-8">
-    <link rel="stylesheet" type="text/css" href="bower_components/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="bootstrap.min.css">
   </head>
   <body>
     <div id="manager"></div>
-    <script type="text/javascript" src="bower_components/jquery/dist/jquery.js"></script>
-    <script src="bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="bower_components/refimanager/dist/js/ReFiManager.js"></script>
+    <script type="text/javascript" src="jquery.js"></script>
+    <script type="text/javascript" src="bootstrap.min.js"></script>
+    <script type="text/javascript" src="ReFiManager.js"></script>
     <script type="text/javascript">
-      console.log(window);
       $("#manager").ReFiManager({
           baseUrl: "http://rf-manager-server.dev",
           startDirectory: btoa("/"),
