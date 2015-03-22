@@ -4,7 +4,7 @@
 
 `fsObject` is basic object with which ReFiManager works. All items in ReFiManager (files and directories) is representerd by this object.
 
-This structure is expected from server and will be used in [[inserter function|Configuratiom]]
+This structure is expected from server and will be used in [[inserter function|Configuration]]
 
 ### Structure
 
