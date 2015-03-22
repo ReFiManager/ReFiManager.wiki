@@ -57,3 +57,5 @@ pop-up.html
   </body>
 </html>
 ```
+
+## tinyMCE integration
