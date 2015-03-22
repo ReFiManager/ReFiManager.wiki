@@ -59,3 +59,56 @@ pop-up.html
 ```
 
 ## tinyMCE integration
+
+index.html
+
+```html
+<html>
+<head>
+  <meta charset="utf-8">
+</head>
+<body>
+
+<textarea></textarea>
+
+<script type="text/javascript" src="bower_components/jquery/dist/jquery.js"></script>
+<script type="text/javascript" src="tinymce/tinymce.min.js"></script>
+<script type="text/javascript">
+
+  ReFiManagerCallback = function (callback) {
+    tinyMCE.activeEditor.windowManager.open({
+      file : "pop-up.html",
+      title : "ReFiManager",
+      width : $(document).width() - 100,  // Your dimensions may differ - toy around with them!
+      height : $(document).height() - 100,
+      resizable : "yes",
+      inline : "yes",  // This parameter only has an effect if you use the inlinepopups plugin!
+      close_previous : "no"
+    }, {
+      onInsert: function (files) {
+        callback("http://rf-manager-server.dev/" + files[0].type + "/" + files[0].id);
+      }
+    });
+  }
+
+  tinymce.init({
+    selector: "textarea",
+    plugins: [
+        "advlist autolink lists link image charmap print preview anchor",
+        "searchreplace visualblocks code fullscreen",
+        "insertdatetime media table contextmenu paste"
+    ],
+    toolbar: "link image",
+    file_picker_callback: function(callback, value, meta) {
+      ReFiManagerCallback(callback);
+    }
+  });
+</script>
+</body>
+</html>
+```
+
+pop-up.html
+
+```html
+```
