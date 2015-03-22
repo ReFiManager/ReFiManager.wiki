@@ -3,7 +3,7 @@
 ## List of examples
 
 * [[Basic example|Examples#basic-example]]
-* [[tinyMCE integration|Examples#tinyMCE-integration]]
+* [[tinyMCE integration|Examples#tinymce-integration]]
 
 ## Basic example
 
