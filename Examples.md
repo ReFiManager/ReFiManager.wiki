@@ -1,5 +1,9 @@
 # Examples
 
+## List of examples
+
+* [[Basic example|Examples#Basic example]]
+
 ## Basic example
 
 Select files and insert into `<ul>` list
