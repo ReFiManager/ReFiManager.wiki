@@ -111,4 +111,27 @@ index.html
 pop-up.html
 
 ```html
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" type="text/css" href="bower_components/bootstrap/dist/css/bootstrap.min.css">
+  </head>
+  <body>
+    <div id="manager"></div>
+    <script type="text/javascript" src="bower_components/jquery/dist/jquery.js"></script>
+    <script src="bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="tinymce/tinymce.min.js"></script>
+    <script type="text/javascript" src="bower_components/refimanager/dist/js/ReFiManager.js"></script>
+    <script type="text/javascript">
+      $("#manager").ReFiManager({
+          baseUrl: "http://rf-manager-server.dev",
+          startDirectory: btoa("/"),
+          inserter: function (files) {
+            parent.tinymce.activeEditor.windowManager.getParams().onInsert(files);
+            parent.tinymce.activeEditor.windowManager.close();
+          }
+        })
+    </script>
+  </body>
+</html>
 ```
