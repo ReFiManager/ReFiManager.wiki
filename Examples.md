@@ -2,7 +2,8 @@
 
 ## List of examples
 
-* [[Basic example|Examples#Basic example]]
+* [[Basic example|Examples#basic-example]]
+* [[tinyMCE integration|Examples#tinyMCE-integration]]
 
 ## Basic example
 
