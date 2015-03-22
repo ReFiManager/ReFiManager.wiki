@@ -48,6 +48,7 @@ pop-up.html
       $("#manager").ReFiManager({
           baseUrl: "http://api.example.com/v1",
           startDirectory: btoa("/"),
+          multiselect: true,
           inserter: function (files) {
             window.opener.inserter(files);
             window.close();
@@ -126,6 +127,7 @@ pop-up.html
       $("#manager").ReFiManager({
           baseUrl: "http://rf-manager-server.dev",
           startDirectory: btoa("/"),
+          multiselect: false,
           inserter: function (files) {
             parent.tinymce.activeEditor.windowManager.getParams().onInsert(files);
             parent.tinymce.activeEditor.windowManager.close();
