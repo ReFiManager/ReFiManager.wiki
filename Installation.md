@@ -7,7 +7,7 @@ Best way for use ReFiManager in you project is using [bower](http://bower.io/)
 **Bower:**
 
 ```shell
-$ bower install --save https://github.com/ReFiManager/ReFiManager
+$ bower install --save refimanager
 ```
 or you can [download](https://github.com/ReFiManager/ReFiManager/archive/master.zip) this repository
 
