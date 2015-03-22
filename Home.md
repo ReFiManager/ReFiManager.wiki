@@ -8,3 +8,4 @@ Javascript file manager wokrs as RESTfull client
 
 * [[Installation]]
 * [[Configuration]]
+* [[API]]
