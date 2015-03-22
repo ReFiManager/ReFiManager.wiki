@@ -46,7 +46,7 @@ pop-up.html
     <script type="text/javascript" src="ReFiManager.js"></script>
     <script type="text/javascript">
       $("#manager").ReFiManager({
-          baseUrl: "http://rf-manager-server.dev",
+          baseUrl: "http://api.example.com/v1",
           startDirectory: btoa("/"),
           inserter: function (files) {
             window.opener.inserter(files);
