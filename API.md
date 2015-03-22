@@ -49,3 +49,5 @@ This structure is expected from server and will be used in [[inserter function|C
 * `id` in `fsObject` can be `id` from database if you use virtual file system or if you use real file system you can encode path (for example by base64 algorithm) and you get unique `id`. Use path is not recommended because contains `/` and this `id` will be send in URL and with `/` can be problem.
 
 ## Server side API
+
+[You can see full API documentation on apiary.io](http://docs.refimanager.apiary.io/#)
