@@ -92,7 +92,7 @@ index.html
       close_previous : "no"
     }, {
       onInsert: function (files) {
-        callback("http://rf-manager-server.dev/" + files[0].type + "/" + files[0].id);
+        callback(files[0].id);
       }
     });
   }
