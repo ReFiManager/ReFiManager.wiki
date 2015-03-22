@@ -6,4 +6,5 @@ Javascript file manager wokrs as RESTfull client
 
 ## Content
 
-* [[Installation|Installation]]
+* [[Installation]]
+* [[Configuration]]
